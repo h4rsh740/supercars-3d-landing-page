@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supercars - 3D Experience</title>
+    <meta name="description" content="Experience the power of our supercars with an interactive 3D view.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="logo">SUPER<span>CARS</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+    </nav>
+
+    <!-- Canvas for 3D Sequence -->
+    <div class="canvas-container" id="home">
+        <div class="canvas-sticky">
+            <canvas id="hero-lightpass"></canvas>
+            <div class="hero-text" id="hero-text">
+                <h1>EXPERIENCE<br>THE POWER</h1>
+                <p>Scroll to interact with the 3D model</p>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL</span>
+                <div class="line"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Content Sections -->
+    <div class="content" id="explore">
+        <section class="info-section right-aligned">
+            <div class="text-content">
+                <h2>Unleash the Beast</h2>
+                <p>Feel the adrenaline rush with our precision-engineered supercars designed to dominate the streets. Every detail is crafted for maximum speed and unparalleled handling.</p>
+            </div>
+            <div class="image-content">
+                <img src="./cars/devon-janse-van-rensburg-yoqHLUayUTg-unsplash.jpg" alt="Red supercar taking off">
+            </div>
+        </section>
+
+        <section class="info-section left-aligned">
+            <div class="image-content">
+                <img src="./cars/martin-katler-Djarq-Jgs2c-unsplash.jpg" alt="Aggressive front view of supercar">
+            </div>
+            <div class="text-content">
+                <h2>Precision & Aerodynamics</h2>
+                <p>Engineered in the wind tunnel, our cars slice through the air. Every curve and edge is crafted to perfection, ensuring maximum downforce and minimal drag.</p>
+            </div>
+        </section>
+
+        <section class="info-section right-aligned">
+            <div class="text-content">
+                <h2>Luxury Meets Performance</h2>
+                <p>Where cutting-edge technology intertwines with unmatched comfort and style. Step into a cockpit engineered for the ultimate driver.</p>
+            </div>
+            <div class="image-content">
+                <img src="./cars/reinhart-julian-VsXHzSdwuik-unsplash.jpg" alt="Interior detailing of supercar">
+            </div>
+        </section>
+        
+        <section class="gallery-wrapper" id="gallery">
+            <h2>Our Collection</h2>
+            <div class="gallery">
+                <img class="gallery-img" src="./cars/spencer-davis-DFnCCRExDdc-unsplash.jpg" alt="Supercar profile view">
+                <img class="gallery-img" src="./cars/wes-tindel-UBioK0WEOvA-unsplash.jpg" alt="Supercar from behind">
+            </div>
+        </section>
+        
+        <footer>
+            <div class="footer-content">
+                <h2>SUPERCARS</h2>
+                <p>Experience the thrill.</p>
+            </div>
+            <p class="copyright">&copy; 2026 SUPERCARS. All Rights Reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
